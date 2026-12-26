@@ -51,8 +51,3 @@ The register records `path,size,entropy,magic,ext,mismatch,priority` per file.
 
 Python 3.8+, standard library only.
 
-## Notes
-
-Developed for MSc Digital Forensics casework. AI-assisted development; all
-outputs verified against independent tools (entropy values cross-checked with
-`binwalk -E` / `ent`, magic typing against `file`).
