@@ -33,9 +33,6 @@
 .EXAMPLE
     .\Invoke-VtUrlSweep.ps1 -ApiKey $env:VT_API_KEY -InputFile urls.txt
     .\Invoke-VtUrlSweep.ps1 -ApiKey $env:VT_API_KEY -InputFile export.csv -UrlColumn url
-
-    Developed for MSc DFIR casework; results reconciled against the web
-    interface before reliance.
 #>
 
 [CmdletBinding()]
