@@ -40,6 +40,3 @@ Windows PowerShell 5.1+ or PowerShell 7+. No modules beyond the box.
 
 ## Notes
 
-Developed for MSc Digital Forensics casework; register results reconciled
-against the VirusTotal web interface before reliance. AI-assisted development,
-all outputs verified against independent tools.
