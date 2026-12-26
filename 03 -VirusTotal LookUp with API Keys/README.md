@@ -37,6 +37,3 @@ undetected, reputation, last_analysis_date, status`.
 ## Requirements
 
 Windows PowerShell 5.1+ or PowerShell 7+. No modules beyond the box.
-
-## Notes
-
