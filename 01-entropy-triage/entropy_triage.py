@@ -23,8 +23,6 @@ Usage:
   python3 entropy_triage.py /path/to/scan --csv triage.csv
   python3 entropy_triage.py /mnt/evidence --min-size 512 --ext-mismatch-only
 
-Developed for MSc DFIR casework; AI-assisted development, all dispositions
-verified against independent tools before reliance.
 """
 
 import argparse
